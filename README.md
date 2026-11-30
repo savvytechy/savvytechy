@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:00C9FF&height=150&section=header" />
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=1000&color=FF6AD5&center=true&vCenter=true&width=700&lines=Sania+Jeswin" alt="Sania Jeswin" />
 </p>
 
