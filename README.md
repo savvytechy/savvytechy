@@ -21,10 +21,9 @@
 ---
 
 ### 📖 Currently learning
-- Deep Learning
-- Natural Language Processing
-- Big Data with Hadoop
-- Design Thinking
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1000&color=00C9FF&center=true&vCenter=true&width=900&lines=Deep+Learning;Natural+Language+Processing;Big+Data+with+Hadoop;Design+Thinking" alt="Currently learning" />
+</p>
 
 ### 💻 Programming languages
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
