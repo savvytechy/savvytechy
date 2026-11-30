@@ -1,11 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:00C9FF&height=200&section=header&text=Sania Jeswin&fontSize=60&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:00C9FF&height=200&section=header&text=Sania+Jeswin&fontSize=60&fontColor=ffffff&animation=fadeIn" />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&lines=BCA+Data+Analytics+Student;Machine+Learning+%26+AI+Enthusiast;Building+things+with+Java+and+Cloud" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&lines=BCA+Data+Analytics+Student;Machine+Learning+%26+AI+Enthusiast;Building+things+with+Java+and+Cloud" alt="Typing SVG" />
 </p>
 
 ---
