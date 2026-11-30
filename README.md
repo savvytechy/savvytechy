@@ -21,9 +21,10 @@
 ---
 
 ### 📖 Currently learning
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1000&color=00C9FF&center=true&vCenter=true&width=900&lines=Deep+Learning;Natural+Language+Processing;Big+Data+with+Hadoop;Design+Thinking" alt="Currently learning" />
-</p>
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F00?style=for-the-badge&logo=databricks&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-8A2BE2?style=for-the-badge&logoColor=white)
+![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
+![Design Thinking](https://img.shields.io/badge/Design_Thinking-FF6AD5?style=for-the-badge&logoColor=white)
 
 ### 💻 Programming languages
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
