@@ -1,9 +1,13 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:00C9FF&height=200&section=header&text=Sania+Jeswin&fontSize=60&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=1000&color=FF6AD5&center=true&vCenter=true&width=700&lines=Sania+Jeswin" alt="Sania Jeswin" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&pause=1000&color=39FF14&center=true&vCenter=true&width=900&lines=BCA+Data+Analytics+Student;Machine+Learning+%26+AI+Enthusiast;Python+%7C+Java+%7C+Big+Data+%7C+Cloud" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1000&color=39FF14&center=true&vCenter=true&width=900&lines=BCA+Data+Analytics+Student;Machine+Learning+%26+AI+Enthusiast;Python+%7C+Java+%7C+Big+Data+%7C+Cloud" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="pixel-sunset.png" width="400" alt="Pixel sunset" />
 </p>
 
 <p align="center">
