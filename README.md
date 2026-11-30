@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:00C9FF&height=200&section=header&text=Eliza&fontSize=60&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:00C9FF&height=200&section=header&text=Sania Jeswin&fontSize=60&fontColor=ffffff&animation=fadeIn" />
 </p>
 
 <p align="center">
@@ -17,10 +17,10 @@
 
 ### 📊 GitHub stats
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=savvytechy&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ### 🐍 Contribution snake
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+  <img src="https://raw.githubusercontent.com/savvytechy/savvytechy/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 </p>
