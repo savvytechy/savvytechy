@@ -6,7 +6,17 @@
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&pause=1000&color=39FF14&center=true&vCenter=true&width=900&lines=BCA+Data+Analytics+Student;Machine+Learning+%26+AI+Enthusiast;Python+%7C+Java+%7C+Big+Data+%7C+Cloud" alt="Typing SVG" />
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=savvytechy&label=Profile+views&color=00C9FF&style=flat-square" alt="Profile views" />
+</p>
+
 ---
+
+### 📖 Currently learning
+- Deep Learning
+- Natural Language Processing
+- Big Data with Hadoop
+- Design Thinking
 
 ### 💻 Programming languages
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
